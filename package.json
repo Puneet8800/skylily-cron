@@ -1,0 +1,11 @@
+{
+  "name": "skylily-cron",
+  "version": "1.0.0",
+  "description": "Cron job management CLI for Clawdbot",
+  "type": "module",
+  "bin": { "sky-cron": "dist/index.js" },
+  "scripts": { "build": "tsc" },
+  "keywords": ["cron", "scheduler", "clawdbot", "skylily"],
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.3.0", "@types/node": "^20.0.0" }
+}
